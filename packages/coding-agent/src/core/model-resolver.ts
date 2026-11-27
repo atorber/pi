@@ -51,6 +51,7 @@ export const defaultModelPerProvider: Partial<Record<KnownProvider, string>> = {
 	meta: "muse-spark-1.3",
 	"cloudflare-workers-ai": "@cf/zai-org/glm-5.3",
 	"cloudflare-ai-gateway": "workers-ai/@cf/zai-org/glm-5.3",
+	"ctyun-token-plan": "ctyun-smart-router",
 	"qwen-token-plan": "qwen3.8-max",
 	"qwen-token-plan-cn": "qwen3.8-max",
 	"qwen-token-plan-individual": "qwen3.8-max",
